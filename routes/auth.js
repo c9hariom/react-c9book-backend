@@ -6,7 +6,7 @@ const bcrypt = require('bcryptjs')
 const jwt = require('jsonwebtoken');
 const fetchuser = require('../middleware/fetchuser');
 
-const JWT_SECRET = 'hithereiam6969@boys'
+const JWT_SECRET = process.env.JWT_SECRET
 
 //create a user using post /api/auth/createuser/
 router.post(
